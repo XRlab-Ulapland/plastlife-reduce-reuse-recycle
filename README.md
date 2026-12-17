@@ -9,6 +9,8 @@ A workshop template for tackling product and waste challenges through three lens
 
 ## The three lenses
 
+![Preview of the Reduce, Reuse, Recycle canvas](TemplatePreview.png)
+
 | Lens | Ask |
 |---|---|
 | **Reduce** | Could we need less material, or fewer products? |
